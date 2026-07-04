@@ -89,11 +89,48 @@ export default function Hero() {
         </Link>
       </div>
     </div>
+        {/* Right Side */}
+        <div className="hero-player">
+          <img
+            src={slide.image}
+            alt={slide.title}
+          />
+        </div>
 
-    {/* Right Side */}
-    <div className="hero-player">
-      <img src={slide.image} alt={slide.title} />
+      </div>
     </div>
 
-  </div>
-</div>
+    <div className="hero-dots">
+      {SLIDES.map((_, i) => (
+        <button
+          key={i}
+          className={`dot ${i === index ? "active" : ""}`}
+          aria-label={`Go to slide ${i + 1}`}
+          onClick={() => setIndex(i)}
+          style={{ border: "none", padding: 0 }}
+        />
+      ))}
+
+      <span>
+        {String(index + 1).padStart(2, "0")} / {String(SLIDES.length).padStart(2, "0")}
+      </span>
+    </div>
+
+    <div className="hero-arrows">
+      <button
+        aria-label="Previous slide"
+        onClick={() => setIndex((index - 1 + SLIDES.length) % SLIDES.length)}
+      >
+        ‹
+      </button>
+
+      <button
+        aria-label="Next slide"
+        onClick={() => setIndex((index + 1) % SLIDES.length)}
+      >
+        ›
+      </button>
+    </div>
+  </section>
+);
+}
