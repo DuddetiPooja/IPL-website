@@ -61,40 +61,39 @@ export default function Hero() {
         <div className="hero-bg-overlay" style={{ background: slide.overlay }} />
       </div>
       <div className="container">
-        <div className="hero-content">
-          {slide.pill && <span className="hero-pill">{slide.pill}</span>}
-          <div className="hero-eyebrow" style={slide.pill ? { marginTop: 2 } : undefined}>{slide.eyebrow}</div>
-          <h1 className="hero-title">{slide.title}</h1>
-          <p className="hero-sub">{slide.sub}</p>
-          {slide.countdown && (
-            <div style={{ marginBottom: 24 }}>
-              <CountdownTimer target={new Date(Date.now() + 1000 * 60 * 60 * 53)} />
-            </div>
-          )}
-          <div className="hero-cta">
-            <Link to={slide.primary.to} className="btn btn-primary">{slide.primary.label}</Link>
-            <Link to={slide.secondary.to} className="btn btn-outline">{slide.secondary.label}</Link>
-          </div>
-        </div>
+  <div className="hero-wrapper">
+
+    {/* Left Side */}
+    <div className="hero-content">
+      {slide.pill && <span className="hero-pill">{slide.pill}</span>}
+
+      <div className="hero-eyebrow">
+        {slide.eyebrow}
       </div>
 
-      <div className="hero-dots">
-        {SLIDES.map((_, i) => (
-          <button
-            key={i}
-            className={`dot ${i === index ? "active" : ""}`}
-            aria-label={`Go to slide ${i + 1}`}
-            onClick={() => setIndex(i)}
-            style={{ border: "none", padding: 0 }}
-          />
-        ))}
-        <span>{String(index + 1).padStart(2, "0")} / {String(SLIDES.length).padStart(2, "0")}</span>
-      </div>
+      <h1 className="hero-title">
+        {slide.title}
+      </h1>
 
-      <div className="hero-arrows">
-        <button aria-label="Previous slide" onClick={() => setIndex((index - 1 + SLIDES.length) % SLIDES.length)}>‹</button>
-        <button aria-label="Next slide" onClick={() => setIndex((index + 1) % SLIDES.length)}>›</button>
+      <p className="hero-sub">
+        {slide.sub}
+      </p>
+
+      <div className="hero-cta">
+        <Link to={slide.primary.to} className="btn btn-primary">
+          {slide.primary.label}
+        </Link>
+
+        <Link to={slide.secondary.to} className="btn btn-outline">
+          {slide.secondary.label}
+        </Link>
       </div>
-    </section>
-  );
-}
+    </div>
+
+    {/* Right Side */}
+    <div className="hero-player">
+      <img src={slide.image} alt={slide.title} />
+    </div>
+
+  </div>
+</div>
