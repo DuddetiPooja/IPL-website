@@ -213,7 +213,33 @@
   position: absolute;
   inset: 0;
 }
-.hero-content { position: relative; z-index: 2; max-width: 780px; }
+.hero-content { position: relative; z-index: 2; max-width: 620px; }
+.hero-wrapper{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    min-height:100vh;
+}
+
+.hero-content{
+    flex:1;
+    max-width:50%;
+}
+
+.hero-player{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    height:100vh;
+}
+
+.hero-player img{
+    width:100%;
+    max-width:650px;
+    height:100%;
+    object-fit:contain;
+}
 .hero-pill {
   display: inline-flex;
   align-items: center;
