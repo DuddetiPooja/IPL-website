@@ -2,6 +2,12 @@
 
 A complete **frontend-only** React website for a fictional/demo "Sunrisers Hyderabad Official Digital Platform" — built with React, Vite, React Router, and plain CSS. No backend, no database, no real APIs. All content is mock/dummy data for UI/UX demonstration purposes only.
 
+## 🔗 Live Demo
+
+**[View the live site →](https://rcb-i9bh.onrender.com)**
+
+> Hosted on Render (free tier). The first load may take a few seconds if the site has been idle.
+
 ## Getting Started
 
 ```bash
@@ -36,23 +42,23 @@ src/
 
 ## Pages & Routes
 
-| Route              | Page                         |
-|---------------------|------------------------------|
-| `/`                 | Home                         |
-| `/squad`            | Team / Squad listing         |
-| `/squad/:id`        | Player Profile               |
-| `/fixtures`         | Fixtures & Results           |
-| `/match-center`     | Live Match Center            |
-| `/news`             | News listing                 |
-| `/news/:id`         | News article detail          |
-| `/videos`           | Videos                       |
-| `/gallery`          | Gallery (masonry + lightbox) |
-| `/fanzone`          | Fan Zone (polls/quiz/rewards)|
-| `/merchandise`      | Merchandise / e-commerce UI  |
-| `/tickets`          | Ticket booking UI            |
-| `/sponsors`         | Sponsors                     |
-| `/community`        | Community / CSR              |
-| `/contact`          | Contact + FAQ                |
+| Route               | Page                          |
+|---------------------|-------------------------------|
+| `/`                 | Home                          |
+| `/squad`            | Team / Squad listing          |
+| `/squad/:id`        | Player Profile                |
+| `/fixtures`         | Fixtures & Results            |
+| `/match-center`     | Live Match Center             |
+| `/news`             | News listing                  |
+| `/news/:id`         | News article detail           |
+| `/videos`           | Videos                        |
+| `/gallery`          | Gallery (masonry + lightbox)  |
+| `/fanzone`          | Fan Zone (polls/quiz/rewards) |
+| `/merchandise`      | Merchandise / e-commerce UI   |
+| `/tickets`          | Ticket booking UI             |
+| `/sponsors`         | Sponsors                      |
+| `/community`        | Community / CSR               |
+| `/contact`          | Contact + FAQ                 |
 | `/points-table`     | IPL points table              |
 
 ## Design System
